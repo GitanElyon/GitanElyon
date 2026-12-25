@@ -2,9 +2,10 @@
 ```text
      Name : GitanElyon
        OS : NixOS
- Projects : Qst, Awesome Qst
+ Projects : Qst, Awesome Qst, Monke
 Languages : Rust, Go, JavaScript, Python...
   Discord : gitanelyon
+   Matrix : @elyongitan:matrix.org
   Website : https://gitanelyon.dev
 ```
 
